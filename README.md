@@ -123,6 +123,9 @@ const nirmanyu = {
 > Auto-generated list of my own repositories (forks excluded). Updates daily.
 
 <!-- REPOS:START -->
+| Repository | Description | Language | Stars |
+| :--- | :--- | :--- | :---: |
+| [**delhi-aqi-forecasting**](https://github.com/NirmanyuSehgal/delhi-aqi-forecasting) | - | Jupyter Notebook | 0 |
 <!-- REPOS:END -->
 
 <br/>
