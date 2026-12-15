@@ -1,50 +1,157 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Nirmanyu Sehgal</h1>
-
-<img src="https://avatars.githubusercontent.com/u/215811115?v=4" width="180" alt="Nirmanyu Sehgal GitHub avatar" />
-
-## 📌 About Me
-- 💡 <em>I'm a Computer Science student passionate about building intelligent systems and practical software solutions. I enjoy exploring AI/ML, full-stack development, and automation, turning ideas into scalable, real-world applications. I'm driven by curiosity, continuous learning, and the challenge of understanding how things work under the hood.</em>
-
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=nirmanyusehgal&theme=nightowl&hide_border=true&cache_seconds=86400" alt="nirmanyusehgal's GitHub Streak" width="49%" />
-</p>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=nirmanyusehgal&theme=github-dark&mode=dark" alt="Top Languages" />
-</p>
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=nirmanyusehgal&theme=github-dark&mode=dark" alt="Nirmanyu Sehgal's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=nirmanyusehgal&theme=github-dark&mode=dark" alt="nirmanyusehgal's Activity Graph" />
-</p>
-
-## 🛠️ Languages & Tools
-
-> ## Programming Languages
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## DevOps & Cloud
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
-
-## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/nirmanyu-sehgal-1650023a4/" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:sehgalnirmanyu@gmail.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
-
+<!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
 <div align="center">
-  <!---->
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0f2027,100:00d9ff&height=220&section=header&text=Nirmanyu%20Sehgal&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=CS%20Student%20%E2%80%A2%20AI%2FML%20%E2%80%A2%20Full-Stack%20%E2%80%A2%20Automation&descSize=18&descAlignY=60&animation=fadeIn" alt="header banner" width="100%" />
+
+<a href="https://github.com/nirmanyusehgal">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=00D9FF&center=true&vCenter=true&width=700&lines=%24+whoami+%E2%86%92+Nirmanyu+Sehgal;%24+building+--intelligent-systems;%24+exploring+AI%2FML+%7C+Full-Stack+%7C+Automation;%24+curiosity+%3E+comfort+zone" alt="Typing SVG" />
+</a>
+
+<br/>
+
+<img src="https://img.shields.io/github/followers/nirmanyusehgal?style=for-the-badge&logo=github&logoColor=white&color=0d1117&labelColor=161b22" alt="Followers" />
+<img src="https://img.shields.io/github/stars/nirmanyusehgal?style=for-the-badge&logo=github&logoColor=white&color=0d1117&labelColor=161b22&label=Total%20Stars" alt="Stars" />
+<img src="https://komarev.com/ghpvc/?username=nirmanyusehgal&style=for-the-badge&color=00d9ff&label=PROFILE+VIEWS" alt="Profile views" />
+
 </div>
 
-<p align="center"><sub> · Nirmanyu Sehgal · </p>
+<br/>
+
+<!-- ═══════════════════════════ ABOUT ═══════════════════════════ -->
+## 🧠 `about_me.md`
+
+```ts
+const nirmanyu = {
+  role: "Computer Science Student",
+  focus: ["AI / ML", "Full-Stack Development", "Automation"],
+  mission: "Turn ideas into scalable, real-world applications",
+  drivenBy: ["Curiosity", "Continuous learning", "Understanding how things work under the hood"],
+  status: "Building. Learning. Shipping.",
+};
+```
+
+<br/>
+
+<!-- ═══════════════════════════ STATS ═══════════════════════════ -->
+## 📊 `github_stats.sh`
+
+> Widgets below refresh automatically from live GitHub data.
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=nirmanyusehgal&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&include_all_commits=true&count_private=true&rank_icon=github" alt="GitHub Stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nirmanyusehgal&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&langs_count=8" alt="Top Languages" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com/?user=nirmanyusehgal&theme=tokyonight&hide_border=true&background=0d1117&cache_seconds=86400" alt="GitHub Streak" />
+
+<br/><br/>
+
+<img src="https://www.gitskins.com/api/section/heatmap?username=nirmanyusehgal&theme=github-dark&mode=dark" alt="Contribution Heatmap" height="280em" />
+
+<br/><br/>
+
+<img src="https://www.gitskins.com/api/section/stats?username=nirmanyusehgal&theme=github-dark&mode=dark" alt="GitHub Trophies" />
+
+</div>
+
+<br/>
+
+<!-- ═══════════════════════════ SNAKE ═══════════════════════════ -->
+## 🐍 `contribution_snake.svg`
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nirmanyusehgal/nirmanyusehgal/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nirmanyusehgal/nirmanyusehgal/output/github-contribution-grid-snake.svg" />
+    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/nirmanyusehgal/nirmanyusehgal/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</div>
+
+
+<br/>
+
+<!-- ═══════════════════════════ TECH STACK ═══════════════════════════ -->
+## 🛠️ `tech_stack.json`
+
+<details open>
+<summary><b>💻 Languages</b></summary>
+<br/>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,py,java,cpp,php&perline=6&theme=dark" alt="Languages" />
+</p>
+</details>
+
+<details open>
+<summary><b>🎨 Frontend</b></summary>
+<br/>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,bootstrap&perline=6&theme=dark" alt="Frontend" />
+</p>
+</details>
+
+<details open>
+<summary><b>⚙️ Backend & Databases</b></summary>
+<br/>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mysql,postgres,mongodb,redis,sqlite&perline=7&theme=dark" alt="Backend and Databases" />
+</p>
+</details>
+
+<details open>
+<summary><b>☁️ DevOps & Cloud</b></summary>
+<br/>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,azure,jenkins&perline=6&theme=dark" alt="DevOps and Cloud" />
+</p>
+</details>
+
+<details open>
+<summary><b>🧰 Tools</b></summary>
+<br/>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,vscode,figma,postman,webpack,vite&perline=6&theme=dark" alt="Tools" />
+</p>
+</details>
+
+<br/>
+
+<!-- ═══════════════════════════ PINNED / FEATURED ═══════════════════════════ -->
+## 🚀 `featured_projects/`
+
+> Auto-generated list of my own repositories (forks excluded). Updates daily.
+
+<!-- REPOS:START -->
+<!-- REPOS:END -->
+
+<br/>
+
+<!-- ═══════════════════════════ CONNECT ═══════════════════════════ -->
+## 📡 `connect.sh`
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/nirmanyu-sehgal-1650023a4/" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="mailto:sehgalnirmanyu@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+</a>
+<a href="https://github.com/nirmanyusehgal">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+
+</div>
+
+<br/>
+
+<!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=4000&pause=1000&color=8B949E&center=true&vCenter=true&width=600&lines=%2F%2F+Thanks+for+stopping+by+%F0%9F%91%8B;%2F%2F+Let%27s+build+something+great+together" alt="Footer typing" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0f2027,100:00d9ff&height=120&section=footer" alt="footer banner" width="100%" />
+
+</div>
+
