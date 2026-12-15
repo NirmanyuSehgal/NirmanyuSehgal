@@ -35,8 +35,6 @@ const nirmanyu = {
 <!-- ═══════════════════════════ STATS ═══════════════════════════ -->
 ## 📊 `github_stats.sh`
 
-> Widgets below refresh automatically from live GitHub data.
-
 <div align="center">
 
 <img height="180" src="https://github-readme-stats.vercel.app/api?username=nirmanyusehgal&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&include_all_commits=true&count_private=true&rank_icon=github" alt="GitHub Stats" />
@@ -46,13 +44,6 @@ const nirmanyu = {
 
 <img src="https://streak-stats.demolab.com/?user=nirmanyusehgal&theme=tokyonight&hide_border=true&background=0d1117&cache_seconds=86400" alt="GitHub Streak" />
 
-<br/><br/>
-
-<img src="https://www.gitskins.com/api/section/heatmap?username=nirmanyusehgal&theme=github-dark&mode=dark" alt="Contribution Heatmap" height="280em" />
-
-<br/><br/>
-
-<img src="https://www.gitskins.com/api/section/stats?username=nirmanyusehgal&theme=github-dark&mode=dark" alt="GitHub Trophies" />
 
 </div>
 
