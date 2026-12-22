@@ -116,6 +116,7 @@ const nirmanyu = {
 <!-- REPOS:START -->
 | Repository | Description | Language | Stars |
 | :--- | :--- | :--- | :---: |
+| [**twiggy-genie**](https://github.com/NirmanyuSehgal/twiggy-genie) | order food from any AI assistant over MCP | TypeScript | 0 |
 | [**delhi-aqi-forecasting**](https://github.com/NirmanyuSehgal/delhi-aqi-forecasting) | - | Jupyter Notebook | 0 |
 <!-- REPOS:END -->
 
