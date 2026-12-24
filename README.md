@@ -116,6 +116,8 @@ const nirmanyu = {
 <!-- REPOS:START -->
 | Repository | Description | Language | Stars |
 | :--- | :--- | :--- | :---: |
+| [**forecast-price-agent**](https://github.com/NirmanyuSehgal/forecast-price-agent) | - | Python | 0 |
+| [**project-echo**](https://github.com/NirmanyuSehgal/project-echo) | - | Python | 0 |
 | [**twiggy-genie**](https://github.com/NirmanyuSehgal/twiggy-genie) | order food from any AI assistant over MCP | TypeScript | 0 |
 | [**delhi-aqi-forecasting**](https://github.com/NirmanyuSehgal/delhi-aqi-forecasting) | - | Jupyter Notebook | 0 |
 <!-- REPOS:END -->
